@@ -1,67 +1,75 @@
 
 <div align="center">
 
-# Zagato
+# ZAGATO.
 
-**ADS Student | Aspiring Software Developer**
+### <span style="color:#1DB954;">Learning. Building. Evolving.</span>
 
-Learning, building and evolving through code.
+**ADS Student · Java Developer in Progress**
 
 <br>
 
-<a href="https://www.linkedin.com/in/weverton-zagato-026299259/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white">
-</a>
-<a href="https://www.alura.com.br/">
-  <img src="https://img.shields.io/badge/Alura-Student-0077C8?style=flat-square&logoColor=white">
-</a>
+Studying software development, exploring new ideas  
+and turning knowledge into practical projects.
+
+<br>
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="65%" valign="middle">
-
-### About me
-
-- 🎓 ADS student at UNIC — Cuiabá, Brazil.
-- ☕ Focused on Java and programming logic.
-- 📚 Learning through Alura and practical projects.
-- 💻 Interested in software development and backend.
-
-</td>
-<td width="35%" align="center" valign="middle">
-
-<img src="./assets/zagato-cat-walk.gif" width="180" alt="Walking cat with blue eyes">
-
-</td>
-</tr>
-</table>
-
----
-
 <div align="center">
 
-### Technologies & Tools
+## ABOUT ME
 
-<img src="https://skillicons.dev/icons?i=java,python,git,github,vscode" />
+Systems Analysis and Development student at **UNIC**,  
+based in Cuiabá, Brazil.
 
-<br><br>
+Currently focused on **Java, Programming Logic**  
+and software development fundamentals.
 
-### Currently Learning
-
-**Java · Programming Logic · Computational Intelligence**
+Complementing my academic journey through **Alura**  
+and hands-on projects.
 
 <br>
 
-<a href="mailto:wevertonrobertzagato@gmail.com">
-  <img src="https://img.shields.io/badge/Contact%20me-Email-333333?style=flat-square&logo=gmail&logoColor=white">
+## MY TOOLKIT
+
+<a href="https://www.java.com/">
+  <img src="https://img.shields.io/badge/JAVA-121212?style=for-the-badge&logo=openjdk&logoColor=ED8B00" />
+</a>
+<a href="https://code.visualstudio.com/">
+  <img src="https://img.shields.io/badge/VS_CODE-121212?style=for-the-badge&logo=visualstudiocode&logoColor=29B6F6" />
 </a>
 
 <br><br>
 
-<sub>Made with curiosity and a little bit of code.</sub>
+## LEARNING PATH
+
+**Java** · Programming Logic · Software Development
+
+Learning through **UNIC + Alura**
+
+<br>
+
+## CONNECT WITH ME
+
+<a href="https://www.instagram.com/zagatothesir/">
+  <img src="https://img.shields.io/badge/INSTAGRAM-121212?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+</a>
+<a href="https://github.com/WevertonZagato">
+  <img src="https://img.shields.io/badge/GITHUB-121212?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+<a href="mailto:wevertonrobertzagato@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-121212?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/ALURA-1DB954?style=flat-square&logoColor=white" />
+
+<br><br>
+
+<sub>MADE WITH CURIOSITY. POWERED BY COFFEE.</sub>
 
 </div>
