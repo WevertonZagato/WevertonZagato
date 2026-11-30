@@ -22,11 +22,11 @@ Learning through Alura, university and practical projects.
 ### TECHNOLOGY & CONTACT
 
 <a href="https://www.oracle.com/java/" title="Java">
-  <img src="https://cdn.simpleicons.org/java/FFFFFF" width="32" height="32" alt="Java"/>
+ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="30" height="30" alt="Java"/>
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://code.visualstudio.com/" title="Visual Studio Code">
-  <img src="https://cdn.simpleicons.org/visualstudiocode/FFFFFF" width="32" height="32" alt="VS Code"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="30" height="30" alt="VS Code"/>
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.instagram.com/zagatothesir/" title="Instagram">
