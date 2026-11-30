@@ -1,75 +1,54 @@
 
 <div align="center">
 
-# ZAGATO.
+# ZAGATO
 
-### <span style="color:#1DB954;">Learning. Building. Evolving.</span>
+**ADS Student · Aspiring Software Developer**
 
-**ADS Student · Java Developer in Progress**
-
-<br>
-
-Studying software development, exploring new ideas  
-and turning knowledge into practical projects.
+*Somewhere between code, chess and late nights.*
 
 <br>
 
-</div>
-
----
-
-<div align="center">
-
-## ABOUT ME
-
-Systems Analysis and Development student at **UNIC**,  
-based in Cuiabá, Brazil.
-
-Currently focused on **Java, Programming Logic**  
-and software development fundamentals.
-
-Complementing my academic journey through **Alura**  
-and hands-on projects.
+<img
+  src="https://wallpapersok.com/images/hd/room-of-anime-boy-sad-aesthetic-k151nrg4qpd1g862.jpg"
+  width="100%"
+  alt="Late night coding atmosphere"
+/>
 
 <br>
 
-## MY TOOLKIT
+I'm an ADS student at UNIC, based in Cuiabá, Brazil.
 
-<a href="https://www.java.com/">
-  <img src="https://img.shields.io/badge/JAVA-121212?style=for-the-badge&logo=openjdk&logoColor=ED8B00" />
+Currently focused on **Java, programming logic and software development**.
+
+Learning through Alura, university and practical projects.
+
+<br>
+
+### TECHNOLOGY & CONTACT
+
+<a href="https://www.oracle.com/java/" title="Java">
+  <img src="https://cdn.simpleicons.org/java/FFFFFF" width="32" height="32" alt="Java"/>
 </a>
-<a href="https://code.visualstudio.com/">
-  <img src="https://img.shields.io/badge/VS_CODE-121212?style=for-the-badge&logo=visualstudiocode&logoColor=29B6F6" />
+&nbsp;&nbsp;&nbsp;
+<a href="https://code.visualstudio.com/" title="Visual Studio Code">
+  <img src="https://cdn.simpleicons.org/visualstudiocode/FFFFFF" width="32" height="32" alt="VS Code"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/zagatothesir/" title="Instagram">
+  <img src="https://cdn.simpleicons.org/instagram/FFFFFF" width="32" height="32" alt="Instagram"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/WevertonZagato" title="GitHub">
+  <img src="https://cdn.simpleicons.org/github/FFFFFF" width="32" height="32" alt="GitHub"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:wevertonrobertzagato@gmail.com" title="Email">
+  <img src="https://cdn.simpleicons.org/gmail/FFFFFF" width="32" height="32" alt="Email"/>
 </a>
 
 <br><br>
 
-## LEARNING PATH
-
-**Java** · Programming Logic · Software Development
-
-Learning through **UNIC + Alura**
-
-<br>
-
-## CONNECT WITH ME
-
-<a href="https://www.instagram.com/zagatothesir/">
-  <img src="https://img.shields.io/badge/INSTAGRAM-121212?style=for-the-badge&logo=instagram&logoColor=E4405F" />
-</a>
-<a href="https://github.com/WevertonZagato">
-  <img src="https://img.shields.io/badge/GITHUB-121212?style=for-the-badge&logo=github&logoColor=FFFFFF" />
-</a>
-<a href="mailto:wevertonrobertzagato@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-121212?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/ALURA-1DB954?style=flat-square&logoColor=white" />
-
-<br><br>
-
-<sub>MADE WITH CURIOSITY. POWERED BY COFFEE.</sub>
+<sub>♟ Think twice. Code once.</sub>
 
 </div>
