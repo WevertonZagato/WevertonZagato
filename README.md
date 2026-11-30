@@ -1,40 +1,139 @@
-<h1 align="center">Hi 👋, I'm Rob Zagato</h1>
-<h3 align="center">Full Stack Developer building modern and high-quality web applications</h3>
 
-<br/> 
-- 🔭 📚 ADS student at UNIC – Cuiabá/MT.
+<div align="center">
 
-- 🌱 I’m currently improving my skills in **Java, SQL, and Programming Logic.**
+<h1>⚡ ZAGATO</h1>
 
-- 💡 I am a beginner in development/engineering, but I am dedicated.
-  
-- ⚡ Beginner developer passionate about technology and constant evolution.
+<h3>Software Development | ADS Student</h3>
+
+<p>
+  Learning to build software, one line of code at a time.
+</p>
+
+<a href="https://www.linkedin.com/in/weverton-zagato-026299259/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:wevertonrobertzagato@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.alura.com.br/">
+  <img src="https://img.shields.io/badge/Alura-My_Learning_Path-0077C8?style=flat-square&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-<h3 align="center">Connect with me:</h3>
+## 👨‍💻 About Me
 
-<p align="center">
- 
-  </a>
-  <a href="https://www.linkedin.com/in/weverton-zagato-026299259/g" target="_blank" style="margin-right: 50px;">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="50" />
-  </a> 
-  <a href="https://www.instagram.com/zagatothesir?igsh=OTVheno2amo1N3A1" target="_blank" style="margin-right: 50px;">
-    <img src="https://skillicons.dev/icons?i=instagram" height="50" />
-  </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=wevertonrobertzagato@gmail.com&su=Contato%20via%20GitHub&body=Olá%20Weverton," target="_blank">
-  <img src="https://skillicons.dev/icons?i=gmail" height="50" />
-    
-   <a href="https://discord.com/users/1429528538653917307" target="_blank">
-  <img src="https://skillicons.dev/icons?i=discord" height="50" />
-  </a>
+```java
+public class Zagato {
+
+    String education = "Systems Analysis and Development";
+    String university = "UNIC";
+    String location = "Cuiabá, Brazil";
+
+    String mainFocus = "Java Development";
+    String learning = "Software Engineering";
+
+    String mindset = "Learn. Build. Improve.";
+}
+```
+
+I'm an ADS student interested in understanding how software is designed, developed and improved.
+
+Currently focusing on Java, programming logic and software development fundamentals.
+
+I also use online courses, especially **Alura**, to complement my academic studies and expand my knowledge through practice.
+
+---
+
+## 💻 Tech Stack
+
+**Main Language**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 </p>
-<!-- Languages & Tools -->
-<h3 align="center">📚 Languages ​​I am studying</h3>
+
+**Other Technologies & Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode" />
+</p>
+
+---
+
+## 📚 Learning & Education
+
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🎓 UNIC</h3>
+      <p>Systems Analysis and Development (ADS)</p>
+      <p><a href="https://www.unic.com.br/">Academic education</a></p>
+    </td>
+    <td width="50%">
+      <h3>📖 Alura</h3>
+      <p>Complementary learning and technical development.</p>
+      <p><a href="https://www.alura.com.br/">Learning platform</a></p>
+    </td>
+  </tr>
+</table>
+
+### Currently Studying
+
+- ☕ Java and programming fundamentals
+- 🧠 Computational Intelligence — Alura
+- 🧩 Programming Logic
+- ⚙️ Software Development
+
+---
+
+## 🎯 Development Journey
+
+| Focus | Current Direction |
+|:---|:---|
+| Java | Main learning focus |
+| Python | Basic knowledge and automation |
+| Git & GitHub | Version control and repositories |
+| Software Development | Practical projects and problem solving |
+
+---
+
+## 📊 GitHub Statistics
+
 <div align="center">
-  
-  <img src="https://skillicons.dev/icons?i=java,vscode" /><br>
- 
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=WevertonZagato&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WevertonZagato&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br><br>
+
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=WevertonZagato&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🌐 Find Me Around
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/weverton-zagato-026299259/">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/zagatothesir/">
+  <img src="https://skillicons.dev/icons?i=instagram" height="40" />
+</a>
+&nbsp;
+<a href="mailto:wevertonrobertzagato@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" height="40" />
+</a>
+
+<br><br>
+
+<sub>Built with curiosity. Improved with consistency.</sub>
 
 </div>
