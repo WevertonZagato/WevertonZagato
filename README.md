@@ -25,7 +25,7 @@ Learning through Alura, university and practical projects.
 &nbsp;&nbsp;&nbsp;
 <a href="https://code.visualstudio.com/" title="Visual Studio Code"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="30" height="30" alt="VS Code"/></a>
 &nbsp;&nbsp;&nbsp;
-<a href="https://www.instagram.com/zagatothesir/" title="Instagram"><img src="https://cdn.simpleicons.org/instagram" width="30" height="30" alt="Instagram"/></a>
+<a href="https:https://www.instagram.com/zagato0o/" title="Instagram"><img src="https://cdn.simpleicons.org/instagram" width="30" height="30" alt="Instagram"/></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://github.com/WevertonZagato" title="GitHub"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="30" height="30" alt="GitHub"/></a>
 &nbsp;&nbsp;&nbsp;
