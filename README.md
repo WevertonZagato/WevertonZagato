@@ -5,7 +5,7 @@
 
 **ADS Student · Aspiring Software Developer**
 
-*Somewhere between code, chess and late nights.*
+*Somewhere between code, chess and late niights.*
 <br>
 <img
   src="https://wallpapersok.com/images/hd/room-of-anime-boy-sad-aesthetic-k151nrg4qpd1g862.jpg"
